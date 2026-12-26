@@ -1,2 +1,104 @@
-# gatget-academy-releases
-Official GATGET Academy Android releases and changelogs.
+<p align="center"><img src="screenshots/icon.png" width="96" alt="Logo von GATGET Academy"></p>
+
+# GATGET Academy
+
+**IT und Cybersecurity lernen, Station für Station.** Eine Lern-App für Android,
+auf Deutsch und Englisch. Lernen geht komplett offline: ohne Konto, ohne Werbung,
+ohne Tracking.
+
+[**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
+
+> **Vorabversion:** 0.2.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
+
+| Heute | Netzplan | Üben | Trainer |
+| --- | --- | --- | --- |
+| ![Tagesplan mit drei Schritten](screenshots/heute.png) | ![Lernfelder als farbige Linien](screenshots/netzplan.png) | ![Persönlicher Mix und Stolpersteine](screenshots/ueben.png) | ![Subnetting-Trainer](screenshots/trainer.png) |
+
+| Werkzeuge | Rechner (dunkel) | Fortschritt (dunkel) |
+| --- | --- | --- |
+| ![Übersicht der Werkzeuge](screenshots/werkzeuge.png) | ![Subnetting-Rechner](screenshots/rechner-dunkel.png) | ![Level, Lernserie und Wissen](screenshots/fortschritt-dunkel.png) |
+
+*Bilder mit Beispieldaten.*
+
+## Was die App kann
+
+- **Netzwerke von Grund auf:** 58 Kapitel auf acht Linien, von den Grundlagen
+  über Subnetting, VLSM, Routing, VLAN, DHCP/DNS und IPv6 bis zur Fehlersuche.
+- **Üben, das deine Fehler versteht:** ein persönlicher Mix, Wiederholungen zum
+  passenden Zeitpunkt und „Stolpersteine“ aus erkannten Denkfehlern.
+- **Zwölf Störungstickets:** untersuchen, Ursache finden, lösen.
+- **Werkzeuge:** Subnetting-Trainer und -Rechner, Paketreise, Zahlenwandler,
+  CIDR-Spickzettel und Glossar.
+- **Dein Tempo:** nichts ist gesperrt. Wer ein Thema schon kann, geht direkt zum
+  Checkpoint.
+- **Deine Daten:** Der Lernstand bleibt auf dem Gerät und lässt sich als Datei
+  sichern.
+
+Weitere Module (z. B. Betriebssysteme und Security-Grundlagen) sind geplant.
+
+## Installation
+
+Voraussetzung: Android 7.0 oder neuer.
+
+1. Unter [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases)
+   die Datei `gatget-academy-….apk` herunterladen.
+2. Datei öffnen. Fragt Android nach, die Installation aus dieser Quelle
+   (Browser oder Dateimanager) erlauben.
+3. Installation bestätigen. Die Erlaubnis kannst du danach wieder entziehen.
+
+**Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
+Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
+Einstellungen → „Auf Updates prüfen“; für 0.2.0 dort „Vorabversionen anbieten“
+einschalten. Vor einem Update empfiehlt sich eine Datensicherung.
+
+### Datei prüfen (freiwillig)
+
+Jedes Release enthält `SHA256SUMS`:
+
+```bash
+sha256sum --check SHA256SUMS                       # Linux
+Get-FileHash .\gatget-academy-*.apk                # Windows PowerShell
+```
+
+Signaturzertifikat (SHA-256), prüfbar mit `apksigner verify --print-certs`:
+
+```text
+944D1014C8C48719BF7BF7F14D8E0504EF4627526F21CE96B91EB1609607374F
+```
+
+## Datenschutz und Rechtliches
+
+- [Datenschutzerklärung](legal/datenschutz.de.md) · [Impressum](legal/impressum.de.md)
+- [Lizenzen der verwendeten Software und Schriften](THIRD-PARTY-NOTICES.txt)
+
+Dieses Repository enthält nur die fertige App, keinen Quellcode. GATGET Academy
+selbst steht unter keiner Open-Source-Lizenz.
+
+---
+
+## English
+
+**Learn IT and cybersecurity, station by station.** A learning app for Android in
+German and English. Learning works fully offline: no account, no ads, no tracking.
+
+- **Networking from the ground up:** 58 chapters on eight lines, from the basics
+  through subnetting, VLSM, routing, VLAN, DHCP/DNS and IPv6 to troubleshooting.
+- **Practice that understands your mistakes:** a personal mix, well-timed reviews
+  and stumbling blocks from detected reasoning errors.
+- **Twelve support tickets:** investigate, find the cause, fix it.
+- **Tools:** subnetting trainer and calculator, packet journey, number converter,
+  CIDR cheat sheet and glossary.
+
+**Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
+[Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
+open it, allow the installation from this source if Android asks, and confirm. To
+update, install the new APK over the old one; your progress is kept. 0.2.0 is a
+**pre-release**: turn on “Offer pre-releases” in the settings to find it with
+“Check for updates”.
+
+[Privacy policy](legal/privacy.en.md) · [Legal notice](legal/imprint.en.md) ·
+[Third-party notices](THIRD-PARTY-NOTICES.txt)
+
+This repository contains the finished app only, no source code. GATGET Academy
+itself is not released under an open-source licence.
