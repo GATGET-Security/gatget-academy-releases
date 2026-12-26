@@ -14,7 +14,7 @@ Der Anbieter erhält aus der App keine Daten. Daten erreichen ihn nur, wenn du i
 
 ## Daten auf deinem Gerät
 
-Damit die Lernfunktionen arbeiten, speichert GATGET Academy in einer app-internen Datenbank auf deinem Gerät: Kapitelstände und Kartenpositionen, deine Antworten und den Übungsverlauf, Wissensstand und Wiederholungstermine, Lernserie, XP, Level und Erfolge, deine Einstellungen (Sprache, Darstellung, Einstieg, Übungsumfang, Schwierigkeit und ob Vorabversionen angeboten werden) sowie Ergebnisse und Bestzeiten des früheren Prüfungsmodus, falls du ihn genutzt hast.
+Damit die Lernfunktionen arbeiten, speichert GATGET Academy in einer app-internen Datenbank auf deinem Gerät: Kapitelstände und Kartenpositionen, deine Antworten und den Übungsverlauf, Wissensstand und Wiederholungstermine, Lernserie, XP, Level und Erfolge, gemerkte Merksätze, deine Einstellungen (Sprache, Darstellung, Einstieg, Übungsumfang, Schwierigkeit und ob Vorabversionen angeboten werden) sowie Ergebnisse und Bestzeiten des früheren Prüfungsmodus, falls du ihn genutzt hast.
 
 Diese Daten verlassen dein Gerät nicht und sind für den Anbieter nicht zugänglich. Die automatische Android-Systemsicherung ist für GATGET Academy abgeschaltet. Du löschst die Daten, indem du in den Android-Einstellungen die App-Daten löschst oder die App deinstallierst.
 

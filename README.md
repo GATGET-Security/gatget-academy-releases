@@ -8,7 +8,7 @@ ohne Tracking.
 
 [**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
 
-> **Vorabversion:** 0.2.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> **Vorabversion:** 0.3.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
 > „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
 
 | Heute | Netzplan | Üben | Trainer |
@@ -27,6 +27,7 @@ ohne Tracking.
   über Subnetting, VLSM, Routing, VLAN, DHCP/DNS und IPv6 bis zur Fehlersuche.
 - **Üben, das deine Fehler versteht:** ein persönlicher Mix, Wiederholungen zum
   passenden Zeitpunkt und „Stolpersteine“ aus erkannten Denkfehlern.
+- **Eigene Merksätze:** „Merke dir“-Karten sammeln und unter „Üben“ nachlesen.
 - **Zwölf Störungstickets:** untersuchen, Ursache finden, lösen.
 - **Werkzeuge:** Subnetting-Trainer und -Rechner, Paketreise, Zahlenwandler,
   CIDR-Spickzettel und Glossar.
@@ -49,7 +50,7 @@ Voraussetzung: Android 7.0 oder neuer.
 
 **Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
 Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
-Einstellungen → „Auf Updates prüfen“; für 0.2.0 dort „Vorabversionen anbieten“
+Einstellungen → „Auf Updates prüfen“; für 0.3.0 dort „Vorabversionen anbieten“
 einschalten. Vor einem Update empfiehlt sich eine Datensicherung.
 
 ### Datei prüfen (freiwillig)
@@ -86,6 +87,7 @@ German and English. Learning works fully offline: no account, no ads, no trackin
   through subnetting, VLSM, routing, VLAN, DHCP/DNS and IPv6 to troubleshooting.
 - **Practice that understands your mistakes:** a personal mix, well-timed reviews
   and stumbling blocks from detected reasoning errors.
+- **Your own key points:** collect “Remember” boxes and read them under “Practice”.
 - **Twelve support tickets:** investigate, find the cause, fix it.
 - **Tools:** subnetting trainer and calculator, packet journey, number converter,
   CIDR cheat sheet and glossary.
@@ -93,7 +95,7 @@ German and English. Learning works fully offline: no account, no ads, no trackin
 **Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
 [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
 open it, allow the installation from this source if Android asks, and confirm. To
-update, install the new APK over the old one; your progress is kept. 0.2.0 is a
+update, install the new APK over the old one; your progress is kept. 0.3.0 is a
 **pre-release**: turn on “Offer pre-releases” in the settings to find it with
 “Check for updates”.
 
