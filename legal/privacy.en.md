@@ -14,7 +14,7 @@ The provider receives no data from the app. Data only reaches the provider if yo
 
 ## Data on your device
 
-To provide the learning features, GATGET Academy stores in an app-internal database on your device: chapter progress and card positions, your answers and practice history, knowledge state and review dates, learning streak, XP, level and achievements, saved key points, your settings (language, appearance, starting point, round size, difficulty and whether pre-releases are offered), and results and best times of the former exam mode if you used it.
+To provide the learning features, GATGET Academy stores in an app-internal database on your device: chapter progress and card positions, your answers and practice history, knowledge state and review dates, learning streak, XP, level and achievements, saved key points and summary sheets marked as favorites, your settings (language, appearance, starting point, round size, difficulty and whether pre-releases are offered), and results and best times of the former exam mode if you used it.
 
 This data does not leave your device and is not accessible to the provider. The automatic Android system backup is turned off for GATGET Academy. You delete the data by clearing the app data in the Android settings or by uninstalling the app.
 

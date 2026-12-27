@@ -8,7 +8,7 @@ ohne Tracking.
 
 [**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
 
-> **Vorabversion:** 0.3.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> **Vorabversion:** 0.4.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
 > „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
 
 | Heute | Netzplan | Üben | Trainer |
@@ -25,18 +25,25 @@ ohne Tracking.
 
 - **Netzwerke von Grund auf:** 58 Kapitel auf acht Linien, von den Grundlagen
   über Subnetting, VLSM, Routing, VLAN, DHCP/DNS und IPv6 bis zur Fehlersuche.
+- **Betriebssysteme verstehen:** 68 Kapitel auf neun Linien, vom Systemstart über
+  Prozesse, Speicher, Dateisysteme und Rechte bis zur Administration von Linux und
+  Windows.
+- **Tippen statt nur lesen:** ein simuliertes Linux-Terminal und eine simulierte
+  PowerShell. Alles läuft in der App, dein Gerät bleibt unberührt.
 - **Üben, das deine Fehler versteht:** ein persönlicher Mix, Wiederholungen zum
   passenden Zeitpunkt und „Stolpersteine“ aus erkannten Denkfehlern.
-- **Eigene Merksätze:** „Merke dir“-Karten sammeln und unter „Üben“ nachlesen.
-- **Zwölf Störungstickets:** untersuchen, Ursache finden, lösen.
+- **Merksätze und Merkblätter:** „Merke dir“-Karten sammeln und die Merkblätter
+  abgeschlossener Kapitel unter „Üben“ nachlesen.
+- **25 Störungstickets:** untersuchen, Ursache finden, lösen.
 - **Werkzeuge:** Subnetting-Trainer und -Rechner, Paketreise, Zahlenwandler,
-  CIDR-Spickzettel und Glossar.
+  Linux-Terminal, PowerShell, Rechte-Rechner, Scheduling-Labor, Startreise,
+  Nachschlagetabellen und Glossar.
 - **Dein Tempo:** nichts ist gesperrt. Wer ein Thema schon kann, geht direkt zum
   Checkpoint.
 - **Deine Daten:** Der Lernstand bleibt auf dem Gerät und lässt sich als Datei
   sichern.
 
-Weitere Module (z. B. Betriebssysteme und Security-Grundlagen) sind geplant.
+Weitere Module (z. B. Security-Grundlagen) sind geplant.
 
 ## Installation
 
@@ -50,7 +57,7 @@ Voraussetzung: Android 7.0 oder neuer.
 
 **Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
 Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
-Einstellungen → „Auf Updates prüfen“; für 0.3.0 dort „Vorabversionen anbieten“
+Einstellungen → „Auf Updates prüfen“; für 0.4.0 dort „Vorabversionen anbieten“
 einschalten. Vor einem Update empfiehlt sich eine Datensicherung.
 
 ### Datei prüfen (freiwillig)
@@ -85,17 +92,24 @@ German and English. Learning works fully offline: no account, no ads, no trackin
 
 - **Networking from the ground up:** 58 chapters on eight lines, from the basics
   through subnetting, VLSM, routing, VLAN, DHCP/DNS and IPv6 to troubleshooting.
+- **Understand operating systems:** 68 chapters on nine lines, from system start-up
+  through processes, memory, file systems and permissions to the administration of
+  Linux and Windows.
+- **Type, do not just read:** a simulated Linux terminal and a simulated PowerShell.
+  Everything runs inside the app and never touches your device.
 - **Practice that understands your mistakes:** a personal mix, well-timed reviews
   and stumbling blocks from detected reasoning errors.
-- **Your own key points:** collect “Remember” boxes and read them under “Practice”.
-- **Twelve support tickets:** investigate, find the cause, fix it.
+- **Key points and summary sheets:** collect “Remember” boxes and read the sheets of
+  completed chapters under “Practice”.
+- **25 support tickets:** investigate, find the cause, fix it.
 - **Tools:** subnetting trainer and calculator, packet journey, number converter,
-  CIDR cheat sheet and glossary.
+  Linux terminal, PowerShell, permission calculator, scheduling lab, boot journey,
+  cheat sheets and glossary.
 
 **Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
 [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
 open it, allow the installation from this source if Android asks, and confirm. To
-update, install the new APK over the old one; your progress is kept. 0.3.0 is a
+update, install the new APK over the old one; your progress is kept. 0.4.0 is a
 **pre-release**: turn on “Offer pre-releases” in the settings to find it with
 “Check for updates”.
 
