@@ -20,6 +20,10 @@ GATGET Academy is a project under the project and brand name GATGET. GATGET is n
 
 Issa Nemer
 
+## Source ATT&CK
+
+Numbers, names and assignments of the attack techniques come from MITRE ATT&CK®. Descriptions and examples are our own texts. GATGET Academy is not affiliated with MITRE. “© 2026 The MITRE Corporation. This work is reproduced and distributed with the permission of The MITRE Corporation.” The full licence is in the app, in the technique atlas under “Source and licence”.
+
 ## Reporting errors
 
 Please report content or technical errors by email to kontakt@gatget.de or via “Report a bug” in the app settings.
