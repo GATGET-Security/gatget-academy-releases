@@ -8,7 +8,7 @@ ohne Tracking.
 
 [**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
 
-> **Vorabversion:** 0.5.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> **Vorabversion:** 0.6.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
 > „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
 
 | Heute | Netzplan | Üben | Trainer |
@@ -28,6 +28,11 @@ ohne Tracking.
 - **Betriebssysteme verstehen:** 68 Kapitel auf neun Linien, vom Systemstart über
   Prozesse, Speicher, Dateisysteme und Rechte bis zur Administration von Linux und
   Windows.
+- **Security von Anfang an:** 70 Kapitel auf zehn Linien, von Schutzzielen über
+  Phishing, Identitäten, Kryptografie und Netzwerksicherheit bis zu Schadsoftware,
+  Überwachung und Vorfällen. Im Mittelpunkt steht die Verteidigung.
+- **Sicherheitsfälle lösen:** 16 erfundene Fälle in der Security-Leitstelle, dazu
+  Phishing-Labor, Firewall-Simulator und fünf weitere Security-Werkzeuge.
 - **Tippen statt nur lesen:** ein simuliertes Linux-Terminal und eine simulierte
   PowerShell. Alles läuft in der App, dein Gerät bleibt unberührt.
 - **Netze reparieren:** ein Praxislabor mit simulierten Netzen, Netzplan und 21
@@ -36,16 +41,16 @@ ohne Tracking.
   passenden Zeitpunkt und „Stolpersteine“ aus erkannten Denkfehlern.
 - **Merksätze und Merkblätter:** „Merke dir“-Karten sammeln und die Merkblätter
   abgeschlossener Kapitel unter „Üben“ nachlesen.
-- **25 Störungstickets:** untersuchen, Ursache finden, lösen.
+- **35 Störungstickets:** untersuchen, Ursache finden, lösen.
 - **Werkzeuge:** Subnetting-Trainer und -Rechner, Paketreise, Zahlenwandler,
-  Netzwerk-Praxislabor, Linux-Terminal, PowerShell, Rechte-Rechner, Scheduling-Labor, Startreise,
-  Nachschlagetabellen und Glossar.
+  Netzwerk-Praxislabor, Linux-Terminal, Rechte-Rechner, Scheduling-Labor, Startreise,
+  acht Security-Werkzeuge, Nachschlagetabellen und Glossar.
 - **Dein Tempo:** nichts ist gesperrt. Wer ein Thema schon kann, geht direkt zum
   Checkpoint.
 - **Deine Daten:** Der Lernstand bleibt auf dem Gerät und lässt sich als Datei
   sichern.
 
-Weitere Module (z. B. Security-Grundlagen) sind geplant.
+Weitere Module (z. B. Blue Team & SOC und Digitale Forensik) sind geplant.
 
 ## Installation
 
@@ -59,7 +64,7 @@ Voraussetzung: Android 7.0 oder neuer.
 
 **Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
 Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
-Einstellungen → „Auf Updates prüfen“; für 0.5.0 dort „Vorabversionen anbieten“
+Einstellungen → „Auf Updates prüfen“; für 0.6.0 dort „Vorabversionen anbieten“
 einschalten. Vor einem Update empfiehlt sich eine Datensicherung.
 
 ### Datei prüfen (freiwillig)
@@ -97,6 +102,11 @@ German and English. Learning works fully offline: no account, no ads, no trackin
 - **Understand operating systems:** 68 chapters on nine lines, from system start-up
   through processes, memory, file systems and permissions to the administration of
   Linux and Windows.
+- **Security from the start:** 70 chapters on ten lines, from protection goals through
+  phishing, identities, cryptography and network security to malware, monitoring and
+  incidents. The focus is on defense.
+- **Solve security cases:** 16 invented cases in the security control room, plus a
+  phishing lab, a firewall simulator and five more security tools.
 - **Type, do not just read:** a simulated Linux terminal and a simulated PowerShell.
   Everything runs inside the app and never touches your device.
 - **Repair networks:** a lab with simulated networks, a network plan and 21 missions.
@@ -104,15 +114,15 @@ German and English. Learning works fully offline: no account, no ads, no trackin
   and stumbling blocks from detected reasoning errors.
 - **Key points and summary sheets:** collect “Remember” boxes and read the sheets of
   completed chapters under “Practice”.
-- **25 support tickets:** investigate, find the cause, fix it.
+- **35 support tickets:** investigate, find the cause, fix it.
 - **Tools:** subnetting trainer and calculator, packet journey, number converter,
-  networking lab, Linux terminal, PowerShell, permission calculator, scheduling lab, boot journey,
-  cheat sheets and glossary.
+  networking lab, Linux terminal, permission calculator, scheduling lab, boot journey,
+  eight security tools, cheat sheets and glossary.
 
 **Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
 [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
 open it, allow the installation from this source if Android asks, and confirm. To
-update, install the new APK over the old one; your progress is kept. 0.5.0 is a
+update, install the new APK over the old one; your progress is kept. 0.6.0 is a
 **pre-release**: turn on “Offer pre-releases” in the settings to find it with
 “Check for updates”.
 
