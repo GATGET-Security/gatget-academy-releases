@@ -8,7 +8,7 @@ ohne Tracking.
 
 [**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
 
-> **Vorabversion:** 0.10.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> **Vorabversion:** 0.11.0-beta.1 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
 > „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
 
 | Heute | Netzplan | Üben | Trainer |
@@ -39,8 +39,10 @@ ohne Tracking.
   erfundene Aufträge aus, Angriffe simuliert die App nicht.
 - **Digitale Forensik:** 57 Kapitel auf neun Linien und zwölf Missionen im
   Forensik-Labor. Du klärst an erfundenen Beweisen, was geschehen ist und wie sicher das ist.
-- **OSINT (neu):** 60 Kapitel auf neun Linien und zwölf Missionen am Recherchetisch. Du beantwortest
+- **OSINT:** 60 Kapitel auf neun Linien und zwölf Missionen am Recherchetisch. Du beantwortest
   Fragen aus erfundenen offenen Quellen und belegst sie sauber. Menschen sind nie das Ziel.
+- **Scripting & Automatisierung (neu, erster Teil):** 15 Kapitel auf zwei Linien, ein Python-Editor und die erste
+  Mission der Skript-Werkstatt. Programme laufen nur in der App.
 - **Tippen statt nur lesen:** ein simuliertes Linux-Terminal und eine simulierte
   PowerShell. Alles läuft in der App, dein Gerät bleibt unberührt.
 - **Netze reparieren:** ein Praxislabor mit simulierten Netzen, Netzplan und 21
@@ -49,7 +51,7 @@ ohne Tracking.
   passenden Zeitpunkt und „Stolpersteine“ aus erkannten Denkfehlern.
 - **Merksätze und Merkblätter:** „Merke dir“-Karten sammeln und die Merkblätter
   abgeschlossener Kapitel unter „Üben“ nachlesen.
-- **69 Störungstickets:** untersuchen, Ursache finden, lösen.
+- **71 Störungstickets:** untersuchen, Ursache finden, lösen.
 - **Werkzeuge:** Subnetting-Trainer und -Rechner, Paketreise, Zahlenwandler,
   Netzwerk-Praxislabor, Linux-Terminal, PowerShell, Rechte-Rechner, Scheduling-Labor, Startreise,
   Nachschlagetabellen und Glossar, dazu eigene Werkzeuge für Security, SOC,
@@ -73,7 +75,7 @@ Voraussetzung: Android 7.0 oder neuer.
 
 **Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
 Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
-Einstellungen → „Auf Updates prüfen“; für 0.10.0 dort „Vorabversionen anbieten“
+Einstellungen → „Auf Updates prüfen“; für 0.11.0-beta.1 dort „Vorabversionen anbieten“
 einschalten. Vor einem Update empfiehlt sich eine Datensicherung.
 
 ### Datei prüfen (freiwillig)
@@ -122,8 +124,10 @@ German and English. Learning works fully offline: no account, no ads, no trackin
   invented assignments; the app does not simulate attacks.
 - **Digital Forensics:** 57 chapters on nine lines and twelve missions in the
   forensics lab. With invented evidence you work out what happened and how certain that is.
-- **OSINT (new):** 60 chapters on nine lines and twelve missions at the research desk. You answer
+- **OSINT:** 60 chapters on nine lines and twelve missions at the research desk. You answer
   questions from invented open sources and back them up properly. People are never the target.
+- **Scripting & Automation (new, first part):** 15 chapters on two lines, a Python editor and the first mission of the
+  script workshop. Programs run only inside the app.
 - **Type, do not just read:** a simulated Linux terminal and a simulated PowerShell.
   Everything runs inside the app and never touches your device.
 - **Repair networks:** a lab with simulated networks, a network plan and 21 missions.
@@ -131,7 +135,7 @@ German and English. Learning works fully offline: no account, no ads, no trackin
   and stumbling blocks from detected reasoning errors.
 - **Key points and summary sheets:** collect “Remember” boxes and read the sheets of
   completed chapters under “Practice”.
-- **69 support tickets:** investigate, find the cause, fix it.
+- **71 support tickets:** investigate, find the cause, fix it.
 - **Tools:** subnetting trainer and calculator, packet journey, number converter,
   networking lab, Linux terminal, PowerShell, permission calculator, scheduling lab, boot journey,
   cheat sheets and glossary, plus tools of their own for security, SOC, penetration testing,
@@ -140,7 +144,7 @@ German and English. Learning works fully offline: no account, no ads, no trackin
 **Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
 [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
 open it, allow the installation from this source if Android asks, and confirm. To
-update, install the new APK over the old one; your progress is kept. 0.10.0 is a
+update, install the new APK over the old one; your progress is kept. 0.11.0-beta.1 is a
 **pre-release**: turn on “Offer pre-releases” in the settings to find it with
 “Check for updates”.
 
