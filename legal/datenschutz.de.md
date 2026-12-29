@@ -8,7 +8,7 @@ Issa Nemer, Beisingstr. 13, 45141 Essen, Deutschland, E-Mail: kontakt@gatget.de
 
 ## Überblick
 
-GATGET Academy funktioniert ohne Registrierung, ohne Benutzerkonto und ohne eigenen Server. Die App enthält keine Werbung und keine Analyse-, Tracking- oder Absturzmelde-Dienste. Eine Internetverbindung baut sie nur auf, wenn du in den Einstellungen auf „Auf Updates prüfen“ tippst.
+GATGET Academy funktioniert ohne Registrierung, ohne Benutzerkonto und ohne eigenen Server. Die App enthält keine Werbung und keine Analyse-, Tracking- oder Absturzmelde-Dienste. Eine Internetverbindung baut sie nur auf, wenn du in den Einstellungen nach Updates suchst oder eines herunterlädst.
 
 Der Anbieter erhält aus der App keine Daten. Daten erreichen ihn nur, wenn du ihm selbst eine E-Mail sendest.
 
@@ -38,7 +38,9 @@ Du kannst den Entwurf vor dem Senden ändern oder verwerfen; versendet wird er n
 
 Tippst du in den Einstellungen auf „Auf Updates prüfen“, ruft die App die öffentliche Liste der veröffentlichten Versionen bei GitHub ab (api.github.com). Von selbst geschieht das nicht. Dabei erhält GitHub wie bei jedem Aufruf im Internet deine IP-Adresse, den Zeitpunkt und technische Angaben zur Verbindung. Die App sendet keinen Lernstand, keine Gerätekennung, kein Benutzerkonto und nicht deine installierte Version; der Vergleich findet auf deinem Gerät statt. Rechtsgrundlage ist das berechtigte Interesse, dir auf deinen Wunsch aktuelle Versionen anzubieten (Art. 6 Abs. 1 lit. f DSGVO).
 
-„Herunterladen“ und „Auf GitHub ansehen“ öffnen die Seite in deinem Browser. Installiert wird eine neue Version nur, wenn du es in Android bestätigst. GitHub (GitHub, Inc., USA) verarbeitet die Daten nach seiner eigenen Datenschutzerklärung und kann sie auch in den USA verarbeiten.
+Tippst du auf „Herunterladen und installieren“, lädt die App die neue Version und deren Prüfsumme von GitHub (github.com und dessen Dateispeicher githubusercontent.com). GitHub erhält dabei dieselben Angaben wie beim Prüfen und erfährt, welche Datei geladen wird. Die App legt die Datei in ihrem privaten Zwischenspeicher ab, prüft sie auf deinem Gerät und löscht sie, wenn du abbrichst, die Seite verlässt oder die App neu startet. Installiert wird eine neue Version nur, wenn du es in Android bestätigst.
+
+„Im Browser herunterladen“ und „Auf GitHub ansehen“ öffnen die Seite in deinem Browser. GitHub (GitHub, Inc., USA) verarbeitet die Daten nach seiner eigenen Datenschutzerklärung und kann sie auch in den USA verarbeiten.
 
 ## Google Play
 
@@ -46,7 +48,7 @@ Wenn du GATGET Academy über Google Play installierst oder aktualisierst, verarb
 
 ## Berechtigungen
 
-GATGET Academy fragt keine Berechtigungen an: kein Zugriff auf Kamera, Mikrofon, Standort, Kontakte oder Benachrichtigungen. Für Dateien nutzt die App den Android-Dateidialog, der nur Zugriff auf die von dir gewählte Datei oder den gewählten Ordner gewährt. Das App-Paket enthält die Internet-Berechtigung; GATGET Academy nutzt sie nur für „Auf Updates prüfen“.
+GATGET Academy greift nicht auf Kamera, Mikrofon, Standort, Kontakte oder Benachrichtigungen zu. Für Dateien nutzt die App den Android-Dateidialog, der nur Zugriff auf die von dir gewählte Datei oder den gewählten Ordner gewährt. Das App-Paket enthält die Internet-Berechtigung; GATGET Academy nutzt sie nur, um auf deinen Wunsch nach Updates zu suchen und sie zu laden. Damit die App ein geladenes Update an Android übergeben darf, bittet sie dich beim ersten Mal, das Installieren aus dieser Quelle zu erlauben. Du kannst das ablehnen und die Datei im Browser laden oder die Erlaubnis später in den Android-Einstellungen zurücknehmen.
 
 ## Deine Rechte
 
