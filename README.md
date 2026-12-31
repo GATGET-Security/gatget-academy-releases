@@ -8,7 +8,7 @@ ohne Tracking.
 
 [**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
 
-> **Vorabversion:** 0.11.1 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> **Vorabversion:** 0.12.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
 > „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
 
 | Heute | Netzplan | Üben | Trainer |
@@ -56,8 +56,8 @@ ohne Tracking.
   Netzwerk-Praxislabor, Linux-Terminal, PowerShell, Rechte-Rechner, Scheduling-Labor, Startreise,
   Nachschlagetabellen und Glossar, dazu eigene Werkzeuge für Security, SOC,
   Penetration Testing, Forensik, OSINT und Scripting.
-- **Lernen und Praxis verbunden (neu):** Vor vielen Missionen nennt die App das empfohlene
-  Vorwissen, danach führt sie dich zurück zur Mission.
+- **Lernen und Praxis verbunden:** Vor vielen Missionen nennt die App das empfohlene
+  Vorwissen, danach führt sie dich zurück zur Mission. Gelöste Missionen bleiben gespeichert (neu).
 - **Dein Tempo:** nichts ist gesperrt. Wer ein Thema schon kann, geht direkt zum
   Checkpoint.
 - **Deine Daten:** Der Lernstand bleibt auf dem Gerät und lässt sich als Datei
@@ -77,7 +77,7 @@ Voraussetzung: Android 7.0 oder neuer.
 
 **Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
 Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
-Einstellungen → „Auf Updates prüfen“; für 0.11.1 dort „Vorabversionen anbieten“
+Einstellungen → „Auf Updates prüfen“; für 0.12.0 dort „Vorabversionen anbieten“
 einschalten. Ab 0.11.0 lädt und prüft die App eine neue Version auf Wunsch selbst;
 installiert wird erst, wenn du es in Android bestätigst. Vor einem Update empfiehlt
 sich eine Datensicherung.
@@ -144,13 +144,13 @@ German and English. Learning works fully offline: no account, no ads, no trackin
   networking lab, Linux terminal, PowerShell, permission calculator, scheduling lab, boot journey,
   cheat sheets and glossary, plus tools of their own for security, SOC, penetration testing,
   forensics, OSINT and scripting.
-- **Learning and practice connected (new):** many missions name the recommended basics first,
-  then the app takes you back to the mission.
+- **Learning and practice connected:** many missions name the recommended basics first,
+  then the app takes you back to the mission. Solved missions stay saved (new).
 
 **Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
 [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
 open it, allow the installation from this source if Android asks, and confirm. To
-update, install the new APK over the old one; your progress is kept. 0.11.1 is a
+update, install the new APK over the old one; your progress is kept. 0.12.0 is a
 **pre-release**: turn on “Offer pre-releases” in the settings to find it with
 “Check for updates”. From 0.11.0 on, the app downloads and checks a new
 version itself if you ask it to; Android still asks you to confirm.
