@@ -8,7 +8,7 @@ ohne Tracking.
 
 [**Neueste Version herunterladen**](https://github.com/GATGET-Security/gatget-academy-releases/releases) · [English](#english)
 
-> **Vorabversion:** 0.12.2 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
+> **Vorabversion:** 0.15.0 ist zum Ausprobieren gedacht. Rückmeldungen bitte über
 > „Fehler melden“ in den Einstellungen oder an kontakt@gatget.de.
 
 | Heute | Netzplan | Üben | Trainer |
@@ -79,7 +79,7 @@ Voraussetzung: Android 7.0 oder neuer.
 
 **Aktualisieren:** neue APK einfach darüber installieren, der Lernstand bleibt.
 Das gilt auch für die frühere App „Subnetly“ aus derselben Quelle. In der App:
-Einstellungen → „Auf Updates prüfen“; für 0.12.2 dort „Vorabversionen anbieten“
+Einstellungen → „Auf Updates prüfen“; für 0.15.0 dort „Vorabversionen anbieten“
 einschalten. Ab 0.11.0 lädt und prüft die App eine neue Version auf Wunsch selbst;
 installiert wird erst, wenn du es in Android bestätigst. Vor einem Update empfiehlt
 sich eine Datensicherung.
@@ -154,7 +154,7 @@ German and English. Learning works fully offline: no account, no ads, no trackin
 **Install (Android 7.0 or later):** download the `gatget-academy-….apk` from
 [Releases](https://github.com/GATGET-Security/gatget-academy-releases/releases),
 open it, allow the installation from this source if Android asks, and confirm. To
-update, install the new APK over the old one; your progress is kept. 0.12.2 is a
+update, install the new APK over the old one; your progress is kept. 0.15.0 is a
 **pre-release**: turn on “Offer pre-releases” in the settings to find it with
 “Check for updates”. From 0.11.0 on, the app downloads and checks a new
 version itself if you ask it to; Android still asks you to confirm.
